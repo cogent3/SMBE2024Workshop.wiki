@@ -25,7 +25,7 @@ Docker installation instructions for Mac are available at [https://docs.docker.c
 
 ### Download Screencast 
 
-[![Installing Docker on Mac]()](screencasts/mac_install_docker.mp4)
+[![Installing Docker on Mac](screencasts/mac_install_docker.png)](screencasts/mac_install_docker.mp4)
 
 </details>
 <details>
