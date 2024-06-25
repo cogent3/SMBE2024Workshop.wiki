@@ -43,10 +43,6 @@ VS Code is a free, open source, cross platform code editor that is available for
 
 2. **Install VS Code**: Follow the on-screen instructions in the installer.
 
-### Screencast 
-
-**COMING SOON**
-
 </details>
 <details>
 <summary><strong>Installing VS Code on Linux</strong></summary>
