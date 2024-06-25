@@ -30,7 +30,7 @@ The terminal prompt should identify that you are in the (C3) virtual environment
 <details>
 <summary><strong>Working with Cogent3 on Linux</strong></summary>
 
-[![Working with Cogent3 on Linux](screencasts/linux_working_cogent3.png)](screencasts/linux_working_Cogent3.mp4)
+[![Working with Cogent3 on Linux](screencasts/linux_working_Cogent3.png)](screencasts/linux_working_Cogent3.mp4)
 
 </details>
 
