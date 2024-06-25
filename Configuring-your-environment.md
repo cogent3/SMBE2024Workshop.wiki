@@ -2,7 +2,7 @@ You will need to install [Docker Desktop](https://www.docker.com/products/docker
 
 > **Note** 
 > Docker desktop is free for small businesses, personal use, education and non-commercial open source projects.  VS Code is free and open source.
-> When you install Docker you may be asked if you want to create a free account at DockerHub (https://hub.docker.com/).  This is optional.  You will not need a DockerHub account for this workshop.
+> When you install Docker you may be asked if you want to create a free account at [DockerHub](https://hub.docker.com/).  This is optional.  You will not need a DockerHub account for this workshop.
 
 ### Tasks
 1. [[Install Docker]]
