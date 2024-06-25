@@ -1,0 +1,1 @@
+## Any questions about computer setup?  Please ask those in [the discussion thread](https://github.com/cogent3/Cogent3Workshop/discussions/8)
