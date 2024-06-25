@@ -36,4 +36,4 @@ The terminal prompt should identify that you are in the (C3) virtual environment
 
 ## Sending a file to the Cogent3 environment
 
-Now you can [[Send files to the Cogent3 environment]] to work with.
+Now you can [[Send files to the workshop environment]] to work with.
