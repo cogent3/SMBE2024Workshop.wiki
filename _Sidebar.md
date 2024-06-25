@@ -4,6 +4,6 @@
     * [[Install Docker]]
     * [[Verify that docker is running]]
     * [[Install VS Code]]
-    * [[Download the Cogent3 environment]]
+    * [[Download the workshop environment]]
     * [[Working with Cogent3]]
-    * [[Send files to the Cogent3 environment]]
+    * [[Send files to the workshop environment]]
