@@ -5,5 +5,5 @@
     * [[Verify that docker is running]]
     * [[Install VS Code]]
     * [[Download the workshop environment]]
-    * [[Working with Cogent3]]
+    * [[Working with EnsemblLite and Cogent3]]
     * [[Send files to the workshop environment]]
