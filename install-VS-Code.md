@@ -27,7 +27,7 @@ VS Code is a free, open source, cross platform code editor that is available for
 
 ### Download Screencast 
 
-[![Installing VS Code on Mac]()](screencasts/mac_install_code.mp4)
+[![Installing VS Code on Mac](screencasts/mac_install_code.png)](screencasts/mac_install_code.mp4)
 
 </details>
 
@@ -85,7 +85,7 @@ VS Code is a free, open source, cross platform code editor that is available for
 
 ### Download Screencast 
 
-[![Installing VS Code on Linux]()](screencasts/linux_install_code.mp4)
+[![Installing VS Code on Linux](screencasts/linux_install_code.png)](screencasts/linux_install_code.mp4)
 </details>
 
 Once VS Code is installed you are ready to [[download the workshop environment]]
