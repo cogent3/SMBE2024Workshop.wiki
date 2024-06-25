@@ -4,6 +4,7 @@
 > You do not need to sign in to Docker Hub to use Docker Desktop.  You can click on "Skip for now" to skip the step where the Docker Desktop askes you to set up an account.  A dockerHub account is not necessary for this workshop.  You can create one later if you ever want to publish docker images on dockerHub.
 
 <details><summary><strong>Installing Docker on Mac</strong></summary> 
+
 ---
 
 ### System Requirements:
@@ -24,11 +25,13 @@ Docker installation instructions for Mac are available at [https://docs.docker.c
 
 ### Download Screencast 
 
-[![Installing Docker on Mac](screencasts/mac_install_docker.png)](screencasts/mac_install_docker.mp4)
+[![Installing Docker on Mac]()](screencasts/mac_install_docker.mp4)
 
 </details>
 <details>
 <summary><strong>Installing Docker on Windows</strong></summary>
+
+---
 
 ### System Requirements:
 
@@ -47,10 +50,14 @@ Docker installation instructions for Windows are available at [https://docs.dock
 > Docker Desktop defaults to Hyper-V. To use the WSL 2 backend, ensure WSL 2 is set up. Then, in Docker settings under "General", enable "Use the WSL 2 based engine".
 > If you're using an older version of Windows or Windows 10 Home, you might need to use "Docker Toolbox" instead of Docker Desktop. However, Docker Desktop is the recommended version for newer systems, as it provides a more integrated and user-friendly experience.
 
+---
+
 </details>
 
 <details>
 <summary><strong>Installing Docker on Linux</strong></summary>
+
+---
 
 ### System Requirements:
 
@@ -74,6 +81,8 @@ You will need to log out and log back in for this to take effect.
 ### Download Screencast 
 
 [![Installing Docker on Linux](screencasts/linux_install_docker.png)](screencasts/linux_install_docker.mp4)
+
+---
 
 </details>
 
