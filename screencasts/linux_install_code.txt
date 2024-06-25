@@ -1,0 +1,13 @@
+- We're going to install visual studio code on linux
+- Using the instructions on the Cogent3 workshop wiki
+- Let's expand the section for linux
+- First we'll update the package manager - that will require sudo
+- Next we'll import the tools we'll need like wget
+- Now we import Microsoft's GPG (Gnu Privacy Guard) key
+- We'll add Microsoft's repository to our list of repositories
+- and update our package manager again
+- Finally we'll ask the package manager to install 
+    Visual Studio code
+- Once VS code is setup you should be able to open 
+    it from the command line with the command `code` 
+- You should also be able to run it from the GUI

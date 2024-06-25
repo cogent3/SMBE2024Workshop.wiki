@@ -1,0 +1,18 @@
+- We're going to install Docker Desktop on linux
+- Using the instructions on the Cogent3 workshop wiki
+- Let's expand the section for linux 
+- and click on the link to go to the docker install documents
+- select the link for your variant of linux from the table of 
+supported platforms
+- we're running a debian based linux so we'll follow the instructions 
+for debian
+- so we'll download the deb package
+- open it and click on the install button
+- that will require administration access
+- now while that is installing let's add the user to the docker group
+- now that Docker Desktop is installed we can start it in the GUI
+- we will be asked to accept the terms of service
+- and whether we want to set up a dockerhub account - 
+that's optional for this workshop so we'll skip that for now
+- and we can skip the demographic survey
+- And now Docker Desktop is running

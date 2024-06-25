@@ -1,0 +1,37 @@
+- We're going to work with Cogent3 on linux
+- Using the instructions on the Cogent3 workshop wiki
+- First we need to download the devcontainer in 
+    Cogent3_Workshop_2023.zip 
+- when you expand that it will create a folder called 
+    Cogent3_Workshop_2023
+- We're expanding the file in the downloads directory, 
+    but it could be in any directory that you will be 
+    likely to remember, like documents
+- We're going to open VS Code and open Cogent3_Workshop_2023 
+as a folder
+- You'll be asked whether to treat files in this folder as trusted
+- You will see in the Explorer in the top left that we are in  
+    the folder Cogent3_Workshop_2023 which contains 
+- a folder called .devcontainer
+- and a jupyter notebook called sample_notebook.ipynb 
+- VS Code should automatically ask if you want to install the 
+    devcontainer extension 
+- you should click `install`
+- Once Code has installed that extension, 
+    it will recognize that the folder contains a devcontainer, 
+    and ask if you want to reopen the folder in the devcontainer
+- You should click `reopen in container`
+- The first time this runs, it will take a while to build the image 
+    for the container from scratch, 
+- downloading debian, and all the necessary dependencies required 
+    for Cogent3, and setting up the environment
+- We'll fast forward through this process for the video, but it 
+    should take about 10 minutes 
+- when VS Code is done building the image you'll get a message 
+    that the container is ready
+- Then VS code will open the dev container, installing extensions 
+    for Python and Jupyter
+- When the container is ready the remote status at the bottom left 
+    will show that you are connected to the dev container 
+- You can now open up the sample notebook and run code sections in 
+    the notebook against the Cogent3 environment

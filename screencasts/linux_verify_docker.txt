@@ -1,0 +1,7 @@
+- We're going to check that Docker Desktop is running on linux
+- Using the instructions on the Cogent3 workshop wiki
+- Let's open up a terminal session
+- and type docker run hello-world 
+- this will download a small image and run it
+- and we should see a message that says "Hello from Docker!"
+- If we see that message, we're good to go
