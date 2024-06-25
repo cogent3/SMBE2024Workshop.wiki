@@ -1,5 +1,3 @@
-## Configuring your environment
-
 You will need to install [Docker Desktop](https://www.docker.com/products/docker-desktop) and [VS Code](https://code.visualstudio.com/download).  Because both installs require elevated privileges (administrator, root, or `sudo` rights), you may need to ask your IT department to install these for you.
 
 > **Note** 
