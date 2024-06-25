@@ -7,6 +7,4 @@ We will be using Visual Studio code (VS Code). VS Code is a free, open source, c
 
 We will be using VS Code to deploy and manage our isolated environment, as well as providing the terminal interface to EnsemblLite and Jupyter notebook notebook experience for interactive analyses.
 
-# Configuring your environment
-
 To install these and get them ready for the workshop follow the steps in [[configuring your environment]].
