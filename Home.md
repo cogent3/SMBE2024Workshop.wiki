@@ -2,7 +2,7 @@
 
 # Data Wrangling with EnsemblLite and [Cogent3](https://cogent3.org)
 
-We will show how [EnsemblLite](https://github.com/cogent3/EnsemblLite), [cogent3](https://cogent3.org) and associated tools can greatly simplify getting sequence data for analyses.
+We will show how [EnsemblLite](https://github.com/cogent3/EnsemblLite), [cogent3](https://cogent3.org) and associated tools can greatly simplify getting sequence data for molecular evolutionary analyses.
 
 ## Time, Location
 
