@@ -88,4 +88,4 @@ VS Code is a free, open source, cross platform code editor that is available for
 [![Installing VS Code on Linux]()](screencasts/linux_install_code.mp4)
 </details>
 
-Once VS Code is installed you are ready to [[download the Cogent3 environment]]
+Once VS Code is installed you are ready to [[download the workshop environment]]
