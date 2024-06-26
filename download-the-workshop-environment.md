@@ -4,7 +4,7 @@ Download the repository as a [zip file](https://github.com/cogent3/SMBE2024Works
 
 That will create a folder SMBE2024Workshop  with the following files/directories:
 
-* **.devcontainer/** a directory containing the configuration to create an isolated environment in VS Code for the workshop
+* **.devcontainer/** a "hidden" directory containing the configuration to create an isolated environment in VS Code for the workshop
 
 * **data/** a directory containing configuration files for downloading and installing EnsemblLite databases 
 
