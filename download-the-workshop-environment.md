@@ -1,12 +1,6 @@
 ### Download the SMBE 2024 EnsemblLite & Cogent3 Workshop environment
 
-Clone the repository for the workshop environment to your local machine:
-
-```bash
-git clone https://github.com/cogent3/SMBE2024Workshop.git
-```
-
-or download the repository as a [zip file](https://github.com/cogent3/SMBE2024Workshop/archive/refs/heads/main.zip) and unpack it on your local machine.
+Download the repository as a [zip file](https://github.com/cogent3/SMBE2024Workshop/archive/refs/heads/main.zip) and unpack it on your local machine.
 
 That will create a folder SMBE2024Workshop  with the following files/directories:
 
