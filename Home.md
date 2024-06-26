@@ -28,11 +28,13 @@ We will be using Docker to provide the computing environment, so the topics we w
 </details>
 <details>
 <summary>Processing data using Cogent3</summary>
+
 - Using cogent3 to process the exported data
 </details>
 
 <details>
 <summary>Contributing to open source software</summary>
+
 - Explanation of standard practice for contributing to open source software for science
 - Vote on new EnsemblLite feature(s) to be added then let's do a code sprint to add them!
 </details>
