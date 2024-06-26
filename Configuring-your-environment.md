@@ -13,6 +13,6 @@ You will need to install [Docker Desktop](https://www.docker.com/products/docker
 
 4. [[Download the workshop environment]]
 
-5. [[Working with Cogent3]]
+5. [[Working with EnsemblLite and Cogent3]]
 
 6. [[Send files to the workshop environment]]
