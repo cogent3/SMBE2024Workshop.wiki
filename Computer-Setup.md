@@ -1,5 +1,5 @@
 > **Warning**
-> You will need at least **50GB of free disk space** on your laptop for this part!
+> You will need at least **50GB of free disk space** on your laptop for this part of the workshop!
 
 > **Note**
 > You should install both Docker and VS Code on your laptops BEFORE you travel to SMBE. We advise you to do these setup steps while at your home institution.
