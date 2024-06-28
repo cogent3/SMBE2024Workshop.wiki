@@ -34,6 +34,20 @@ The terminal prompt should identify that you are in the (C3) virtual environment
 
 </details>
 
+## Expanding the downloaded data for the great apes
+
+Within the terminal of VS Code connected to the cogent3 VM, change into the data directory.
+
+```shell
+$ cd ~/workshop/data
+```
+then decompress and untar the archive.
+
+```shell
+$ tar zxf apes_112.tar.gz 
+```
+This will take a couple of minutes (depending on your laptop). It will print some warnings to screen (e.g. "`tar: Ignoring unknown...`", ignore them.
+
 ## Sending a file to the Cogent3 environment
 
 Now you can [[Send files to the workshop environment]] to work with.
