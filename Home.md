@@ -15,7 +15,7 @@ Please [fill in the survey](https://docs.google.com/forms/d/e/1FAIpQLSdj6fj1UcDr
 
 **The time:** 11am-4pm, July 7th 2024
 
-**The location:** Salón Costa Alegre, lower floor of the Centro de Convenciones de Puerto Vallarta, Puerto Vallarta, Jal., México
+**The location:** Salón Costa Alegre, 2nd floor of the Centro de Convenciones de Puerto Vallarta, Puerto Vallarta, Jal., México
 
 ## Workshop Content
 
