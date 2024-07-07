@@ -14,3 +14,4 @@
   * [[Section-2-Genome-Centric-Commands]]
   * [[Section-2-Compara-Centric-Commands]]
 
+- [[Section-3-Cogent3]]
