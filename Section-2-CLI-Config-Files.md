@@ -61,7 +61,7 @@ The contents of this file are used to validate the species names entered into th
 
 
 
-> **Note**
+> **WARNING**
 > While at present this file is included in the repository we will be changing this so it is downloaded and always up to date.
 
 ## The exercise
