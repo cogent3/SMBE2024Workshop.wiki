@@ -44,10 +44,10 @@ As part of the installation, a tarball of an EnsemblLite installation for three 
 
 > **Warning**
 >
-> Don't delete the `apes_112.tar.gz` file without editing the Dockerfile, ottherwise it will be redownloaded again!
+> Don't delete the `apes_112.tar.gz` file without editing the Dockerfile, otherwise it will be redownloaded again!
 
 ```sh
-cd ~/workspace/data
+cd ~/workshop/data
 tar zxf apes_112.tar.gz
 ```
 
