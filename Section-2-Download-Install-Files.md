@@ -11,7 +11,7 @@ elt download -c <path to your config file>
 
 This took ~3 minutes on a mediocre internet connection.
 
-If you look inside the staging directory, you will note there is a `downloaded.cfg` file. This is expanded to include all the species (which matters when only an alignment has been indicated) and has modified the install path to be relative to the staging directory.
+If you look inside your staging directory, you will note there is a `downloaded.cfg` file. This is expanded to include all the species (which matters when only an alignment has been indicated) and has modified the install path to be relative to the staging directory.
 
 ## Installing
 
