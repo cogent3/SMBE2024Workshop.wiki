@@ -8,4 +8,6 @@
     * [[Working with EnsemblLite and Cogent3]]
     * [[Send files to the workshop environment]]
 * [[Section-2-EnsemblLite]]
+  * [[Section-2-The-Docker-Container]]
+
 
