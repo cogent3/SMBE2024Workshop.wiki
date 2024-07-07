@@ -45,7 +45,7 @@ This is the workflow is an overview of constructing Cogent3 apps.
 The goal of this section is to **construct an app** that achieves:
 1. Loading incorrectly formatted Phylip alignments
 2. Sequentially estimate phylogenetic models 
- 
+
 An instance of a study is here: [phy_data.zip](https://github.com/cogent3/Cogent3Workshop/files/13385311/phy_data.zip)
 
 
@@ -59,7 +59,7 @@ An instance of a study is here: [phy_data.zip](https://github.com/cogent3/Cogent
 </details>  
 
 - [ ] Step2: Wrap the function into C3 App, by using the decorator `@define_app(app_type=LOADER)`.
-   
+  
      The script can be downloaded here: [parse_bad_phylip.py.zip](https://github.com/cogent3/Cogent3Workshop/files/13387310/parse_bad_phylip.py.zip)
 
 - [ ] Step3: Construct the whole phylogenetic analysis with the composable apps. 
@@ -89,3 +89,4 @@ process.apply_to(ds[:5]) # fine to change the number it applied to
 ```  
 
 </details>
+```

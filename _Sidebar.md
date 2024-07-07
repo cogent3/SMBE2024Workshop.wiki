@@ -12,4 +12,5 @@
   * [[Section-2-CLI-Config-Files]]
   * [[Section-2-Download-Install-Files]]
   * [[Section-2-Genome-Centric-Commands]]
+  * [[Section-2-Compara-Centric-Commands]]
 
