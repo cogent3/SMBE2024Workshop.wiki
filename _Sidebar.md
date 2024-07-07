@@ -10,4 +10,5 @@
 * [[Section-2-EnsemblLite]]
   * [[Section-2-The-Docker-Container]]
   * [[Section-2-CLI-Config-Files]]
+  * [[Section-2-Download-Install-Files]]
 
