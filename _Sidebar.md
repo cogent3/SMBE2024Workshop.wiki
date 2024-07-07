@@ -11,4 +11,5 @@
   * [[Section-2-The-Docker-Container]]
   * [[Section-2-CLI-Config-Files]]
   * [[Section-2-Download-Install-Files]]
+  * [[Section-2-Genome-Centric-Command]]
 
