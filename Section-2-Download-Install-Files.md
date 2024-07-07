@@ -19,7 +19,7 @@ If you look inside your staging directory, you will note there is a `downloaded.
 elt install -d <path to your staging directory>
 ```
 
-This took ~30 seconds on my laptop.
+This took ~30 seconds on my laptop using a single CPU.
 
 ## A comment on compara data
 
