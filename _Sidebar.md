@@ -7,4 +7,5 @@
     * [[Download the workshop environment]]
     * [[Working with EnsemblLite and Cogent3]]
     * [[Send files to the workshop environment]]
+* [[Section-2-EnsemblLite]]
 
