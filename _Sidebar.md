@@ -9,5 +9,5 @@
     * [[Send files to the workshop environment]]
 * [[Section-2-EnsemblLite]]
   * [[Section-2-The-Docker-Container]]
-
+  * [[Section-2-CLI-Config-Files]]
 
