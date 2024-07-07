@@ -22,11 +22,6 @@ You can use your mouse, or the tab and arrow keys to navigate. The main thing to
 
 (The caveat with this interface is that the command is not recorded within your shell's history, so using up arrows will not recover it.)
 
-### The `species.tsv` file
-
-
-### The `sample.cfg` file
-
 The config files have distinct sections for the different types of data.
 
 #### `remote path`
@@ -54,9 +49,20 @@ The `homology` option indicates whether or not you want homology data for the ge
 
 ### [species names]
 
-At present indicating which species you want is done by indicating either the Latin name or common name inside square brackets followed by the line `db = core`. To see which names are supported take a look at the `species.tsv` file which was also created by the `exportrc` subcommand.
+At present indicating which species you want is done by indicating either the Latin name or common name inside square brackets followed by the line `db = core`. To see which names are supported take a look at the `species.tsv` file which was also created by the `exportrc` subcommand (see below).
 
 There is a shortcut to naming species. At present if you want all of the species that are included as a part of one of the whole genome alignment sets then you only need to specify that alignment.
+
+## The `species.tsv` file
+
+This file is a tab delimited file that contains the latin name and common names of the species present at `ensembl.org`. (At the moment it also includes a column for the species prefix of ensemble identifiers however this will be discontinued.)
+
+The contents of this file are used to validate the species names entered into the file indicated above and other operations that are executed by `elt`.
+
+
+
+> **Note**
+> While at present this file is included in the repository we will be changing this so it is downloaded and always up to date.
 
 ## The exercise
 
@@ -65,3 +71,4 @@ Edit the sample.cfg file so that it will download the genomes for yeast and c. e
 Make sure you specify a sensible destination for the staging data and for the installation.
 
 When you have done this we will proceed to the next step.
+
