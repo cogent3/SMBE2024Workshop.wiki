@@ -17,7 +17,7 @@ One solution to is to localise Ensembl data. This is what EnsemblLite does. It i
 - A software API facilitates the development of community extensions.
 
 > **Warning**
-> EnsemblLite is in the early stages of development, so the feature set is currently limited. You can help us prioritise by telling us what features matter to you! You can also contribute code!
+> EnsemblLite is in the early stages of development, so the feature set is currently limited. You can help us prioritise by [telling us what features matter to you](https://github.com/cogent3/EnsemblLite/discussions)! You can also contribute code!
 
 ### The EnsemblLite model
 
