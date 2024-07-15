@@ -1,7 +1,7 @@
 # Cogent3 and its apps
 
 > **NOTE**
-> There's [a screen recording](https://github.com/user-attachments/assets/cb18a873-2e00-470a-bc53-a1e87bae6881) of this part of the workshop.
+> There's [a screen recording](https://github.com/user-attachments/assets/6599fc6c-ff15-4e36-9c01-a9cad5757de5) of this part of the workshop.
 
 [Cogen3](https://cogent3.org) is a software library designed for molecular evolutionary analysis. It is ~20 years old and includes a comprehensive collection of tools for manipulating genomic data and performing molecular evolutionary analyses focused on modelling sequence divergence.
 
