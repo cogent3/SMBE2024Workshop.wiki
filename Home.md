@@ -5,7 +5,7 @@
 We will show how [EnsemblLite](https://github.com/cogent3/EnsemblLite), [cogent3](https://cogent3.org) and associated tools can greatly simplify getting sequence data for molecular evolutionary analyses.
 
 > **Note**
-> Check back here a few days before you depart for the workshop and for the latest updates!
+> **If you like the tools, be sure and GitHub star the [EnsemblLite](https://github.com/cogent3/EnsemblLite) and [Cogent3](https://github.com/cogent3/cogent3) projects!**
 
 ## Time, Location
 
