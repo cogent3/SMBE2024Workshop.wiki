@@ -1,5 +1,8 @@
 # Cogent3 and its apps
 
+> **NOTE**
+> There's [a screen recording](https://github.com/user-attachments/assets/f5d3455c-5171-40c9-b660-d5c653c9d74e) of this part of the workshop.
+
 [Cogen3](https://cogent3.org) is a software library designed for molecular evolutionary analysis. It is ~20 years old and includes a comprehensive collection of tools for manipulating genomic data and performing molecular evolutionary analyses focused on modelling sequence divergence.
 
 In this workshop, we are focusing on the library's data wrangling capabilities. We will be using it interactively within a Jupyter Notebook, so it's time to create one of those within VS Code.
